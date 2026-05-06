@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ObatCare</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICON (WAJIB) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- SPLASH -->
+<div id="splash">
+  <div class="logo-box">
+    <i class="fa-solid fa-pills icon-besar"></i>
+    <h2>ObatCare</h2>
+    <p>Pengingat Minum Obat</p>
+  </div>
+</div>
+
+<!-- APP -->
+<div id="app" class="hidden">
+
+  <!-- HEADER -->
+  <header>
+    <h2><i class="fa-solid fa-user-circle"></i> Gustaf M</h2>
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="Cari obat...">
+    </div>
+  </header>
+
+  <!-- DAFTAR OBAT -->
+  <section class="card">
+    <h3><i class="fa-solid fa-capsules"></i> Daftar Obat Hari Ini</h3>
+    <ul id="list-obat"></ul>
+
+    <button onclick="tambahObat()">
+      <i class="fa-solid fa-plus"></i> Tambah Obat
+    </button>
+  </section>
+
+  <!-- RIWAYAT -->
+  <section class="card">
+    <h3><i class="fa-solid fa-chart-line"></i> Riwayat</h3>
+    <p>Belum ada riwayat</p>
+  </section>
+
+  <!-- PROFIL -->
+  <section class="card profil">
+    <h3><i class="fa-solid fa-user"></i> Profil</h3>
+    <p><i class="fa-solid fa-phone"></i> 0821-3456-7890</p>
+
+    <button><i class="fa-solid fa-pen"></i> Edit Profil</button>
+    <button><i class="fa-solid fa-bell"></i> Notifikasi</button>
+    <button><i class="fa-solid fa-lock"></i> Keamanan</button>
+    <button class="logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+  </section>
+
+  <!-- NAVBAR -->
+  <nav>
+    <button onclick="menu('home')"><i class="fa-solid fa-house"></i></button>
+    <button onclick="menu('obat')"><i class="fa-solid fa-capsules"></i></button>
+    <button onclick="menu('riwayat')"><i class="fa-solid fa-chart-line"></i></button>
+    <button onclick="menu('profil')"><i class="fa-solid fa-user"></i></button>
+  </nav>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
